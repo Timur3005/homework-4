@@ -1,0 +1,11 @@
+{
+  "name": "homework-4",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  },
+  "private": true
+}
